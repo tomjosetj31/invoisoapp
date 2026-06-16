@@ -52,7 +52,7 @@
 
     <!-- CSS: critical (local, render-blocking) -->
     <link rel="stylesheet" href="tailwind.css" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.min.css" />
 
     <!-- CSS: non-critical (deferred, does not block render) -->
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
@@ -496,7 +496,7 @@
               <div class="hero-window-bar" aria-hidden="true">
                 <span></span><span></span><span></span>
               </div>
-              <img src="assets/images/hero/dashboard.webp" alt="Invoiso dashboard for free billing software showing invoices, revenue and business overview" width="1920" height="1080" loading="eager" decoding="async" />
+              <img src="assets/images/hero/dashboard.webp" alt="Invoiso dashboard for free billing software showing invoices, revenue and business overview" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" />
             </div>
             <div class="hero-floating-card hero-floating-card-top" aria-hidden="true">
               <i class="fas fa-file-invoice"></i>
