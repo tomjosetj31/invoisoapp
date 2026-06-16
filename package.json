@@ -5,7 +5,9 @@
   "scripts": {
     "build:css": "tailwindcss -i tailwind-input.css -o tailwind.css --minify",
     "watch:css": "tailwindcss -i tailwind-input.css -o tailwind.css --watch",
-    "build": "npm run build:css"
+    "build:style": "cleancss -o style.min.css style.css",
+    "build:invoice-css": "cleancss -o styles-invoice-maker.min.css styles-invoice-maker.css",
+    "build": "npm run build:css && npm run build:style && npm run build:invoice-css"
   },
   "devDependencies": {
     "clean-css-cli": "^5.6.3",
